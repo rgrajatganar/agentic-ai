@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Agentic AI | Gen AI & Agentic AI Training</title>
+    
+    <!-- External Resources -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="./Pages/Enquiry/enquiry.html">
+    <link rel="stylesheet" href="./Pages/Enquiry/enquiry.css">
+
+    
+    
+</head>
+<body>
+    <!-- Enquiry Popup -->
+  <div class="popup-overlay" id="leadPopup">
+      <div class="lead-popup">
+          <span class="close-popup" id="closePopup">&times;</span>
+          <div class="popup-header">
+              <h3>Ready to Start Your AI Career?</h3>
+              <p>Get our free AI career guide and program brochure</p>
+          </div>
+          <form class="popup-form">
+              <div class="form-group">
+                  <label for="popup-name">Full Name</label>
+                  <input type="text" id="popup-name" required>
+              </div>
+              <div class="form-group">
+                  <label for="popup-email">Email</label>
+                  <input type="email" id="popup-email" required>
+              </div>
+              <div class="form-group">
+                  <label for="popup-phone">Phone (optional)</label>
+                  <input type="tel" id="popup-phone">
+              </div>
+              <button type="submit" class="btn popup-btn">Get Free Resources</button>
+          </form>
+          <div class="popup-footer">
+              We respect your privacy. Unsubscribe at any time.
+          </div>
+        </div>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo"> <a href="index.html">
+                <img src="./assets/logo.png" alt="Master Agentic AI Logo">
+                </a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#why-choose">Why Choose Us</a></li>
+                    <li><a href="#syllabus">Syllabus</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="./Pages/Career.html">Career Path</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why-choose">Why Choose Us</a></li>
+                <li><a href="#syllabus">Syllabus</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="./Pages/Career.html">Career Path</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Join Now Button -->
+    <a href="#contact" class="btn join-btn">Join Now</a>
+
+    <!-- Designations Banner 
+    <section class="designations">
+        <div class="container designations-container">
+            <div class="designation-item">
+                <div class="designation-icon">1</div>
+                <div>AI Research Scientist</div>
+            </div>
+            <div class="designation-item">
+                <div class="designation-icon">2</div>
+                <div>LLM Engineer</div>
+            </div>
+            <div class="designation-item">
+                <div class="designation-icon">3</div>
+                <div>Generative AI Engineer</div>
+            </div>
+            <div class="designation-item">
+                <div class="designation-icon">4</div>
+                <div>AI Agent Engineer</div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Master Program in Gen AI & Agentic AI</h1>
+            <p>Advanced training in <span class="highlight">Agentic Automation</span>, <span class="highlight">LLMs</span>, and <span class="highlight">Generative UI</span> for corporate professionals</p>
+            <a href="#contact" class="btn">Enroll Now</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section" id="why-choose">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Our Agentic AI Training?</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-number">1</div>
+                    <h3>Live Interactive Learning</h3>
+                    <ul>
+                        <li>World-Class Instructors</li>
+                        <li>Expert-Led Mentoring Sessions</li>
+                        <li>Instant doubt clearing</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-number">2</div>
+                    <h3>Lifetime Access</h3>
+                    <ul>
+                        <li>Course Access Never Expires</li>
+                        <li>Free Access to Future Updates</li>
+                        <li>Unlimited Access to Course Content</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-number">3</div>
+                    <h3>24x7 Support</h3>
+                    <ul>
+                        <li>One-On-One Learning Assistance</li>
+                        <li>Help Desk Support</li>
+                        <li>Resolve Doubts in Real-time</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-number">4</div>
+                    <h3>Hands-On Project Based Learning</h3>
+                    <ul>
+                        <li>Industry-Relevant Projects</li>
+                        <li>Course Demo Dataset & Files</li>
+                        <li>Quizzes & Assignments</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-number">5</div>
+                    <h3>Industry Recognised Certification</h3>
+                    <ul>
+                        <li>Training Certificate</li>
+                        <li>Graded Performance Certificate</li>
+                        <li>Certificate of Completion</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-number">6</div>
+                    <h3>Placement Assistance</h3>
+                    <ul>
+                        <li>Resume Building Sessions</li>
+                        <li>Mock Interviews with Experts</li>
+                        <li>Exclusive Job Portal Access</li>
+                        <li>Corporate Referrals & Career Guidance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Syllabus Section -->
+    <section class="section syllabus-page" id="syllabus">
+        <div class="container">
+            <div class="section-title">
+                <h2>Course Syllabus</h2>
+                <p>Comprehensive curriculum covering all aspects of Agentic AI development</p>
+            </div>
+            <div class="syllabus-modules">
+                <div class="module-card">
+                    <h3 class="module-title">Module 1: Foundations of Agentic AI</h3>
+                    <ul class="module-topics">
+                        <li>Introduction to Agentic Automation</li>
+                        <li>LangChain and LangGraph fundamentals</li>
+                        <li>AWS Bedrock for AI applications</li>
+                        <li>Building with Nexus.js and Supabase</li>
+                        <li>Retrieval-Augmented Generation (RAG)</li>
+                        <li>Agentic AI architecture patterns</li>
+                        <li>Case studies of production implementations</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3 class="module-title">Module 2: Development Stack</h3>
+                    <ul class="module-topics">
+                        <li>n8n for workflow automation</li>
+                        <li>Generative UI development</li>
+                        <li>Context engineering patterns</li>
+                        <li>Advanced chatbot architectures</li>
+                        <li>Integration with OpenAI APIs</li>
+                        <li>Multi-modal agent systems</li>
+                        <li>Agent memory and persistence</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3 class="module-title">Module 3: Core Technologies</h3>
+                    <ul class="module-topics">
+                        <li>Prompt chaining techniques</li>
+                        <li>Advanced prompt engineering</li>
+                        <li>LLM optimization strategies</li>
+                        <li>Data science for AI applications</li>
+                        <li>Evaluation and testing methodologies</li>
+                        <li>Agent security and compliance</li>
+                        <li>Performance monitoring</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3 class="module-title">Module 4: Implementation & Deployment</h3>
+                    <ul class="module-topics">
+                        <li>Building enterprise-ready solutions</li>
+                        <li>Scalability and performance</li>
+                        <li>Security and compliance</li>
+                        <li>Capstone project development</li>
+                        <li>Deployment best practices</li>
+                        <li>Cloud deployment (AWS, Azure, GCP)</li>
+                        <li>Maintenance and updates</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3 class="module-title">Module 5: Advanced Integrations</h3>
+                    <ul class="module-topics">
+                        <li>Connecting AI Agents with APIs</li>
+                        <li>Real-time data streaming</li>
+                        <li>Cloud-native AI pipelines</li>
+                        <li>Integration with enterprise software (CRM/ERP)</li>
+                        <li>Voice-based conversational AI</li>
+                        <li>IoT and AI agent interactions</li>
+                        <li>Hybrid AI systems (rule + LLM)</li>
+                        <li>Blockchain + AI use cases</li>
+                        <li>Third-party plugin integration</li>
+                    </ul>
+                </div>
+                 <div class="module-card">
+                    <h3 class="module-title">Module 6: Real-World Applications</h3>
+                    <ul class="module-topics">
+                        <li>AI Agents for customer support</li>
+                        <li>Finance & banking use cases</li>
+                        <li>Healthcare automation with AI</li>
+                        <li>AI for supply chain optimization</li>
+                        <li>Agentic AI in e-commerce</li>
+                        <li>AI-powered recommendation engines</li>
+                        <li>Personalized learning assistants</li>
+                        <li>Case studies of Fortune 500 AI systems</li>
+                        <li>Hands-on industry projects</li>
+                    </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="section" id="tools">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tools & Technologies Covered</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h4>LangChain</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h4>LangGraph</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h4>AWS Bedrock</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h4>Nexus.js</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h4>Supabase</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>RAG</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4>LLM</h4>
+                </div>
+                
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h4>LangFlow</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h4>AutoGen</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>CrewAI</h4>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4>n8n</h4>
+                </div>
+                <div class="tool-item" >
+                    <div class="tool-icon">
+                        <i class="fas fa-cube"></i>
+                    </div><h4>Cluely</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-terminal"></i>
+                    </div><h4>CursorPrompts</h4></div>
+               <!-- <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div><h4>Junie</h4></div> -->
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div><h4>Kiro</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-heart"></i></div><h4>Lovable</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-cogs"></i></div><h4>Manus Agent Tools & Prompt</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-code-branch"></i></div><h4>Open Source Prompts</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-leaf"></i></div><h4>Orchids.app</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-search"></i></div><h4>Perplexity</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-laptop-code"></i></div><h4>Replit</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-share-alt"></i></div><h4>Same.dev</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-project-diagram"></i></div><h4>Trae</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fab fa-apple"></i></div><h4>Xcode</h4></div>
+                <div class="tool-item">
+                    <div class="tool-icon"><i class="fas fa-shapes"></i></div><h4>Dia</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Path Section -->
+    <section class="section" id="careers">
+        <div class="container">
+            <div class="section-title">
+                <h2>AI Career Pathways</h2>
+                <p>High-growth roles in the Agentic & Generative AI revolution</p>
+            </div>
+
+            <div class="pathways-container">
+                <!-- AI Research Scientist -->
+                <div class="pathway-card research">
+                    <div class="pathway-header">
+                        <div class="pathway-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h3>AI Research Scientist</h3>
+                        <div class="salary-range">₹18-35 LPA</div>
+                    </div>
+                    <div class="pathway-body">
+                        <h4>Core Responsibilities:</h4>
+                        <ul>
+                            <li>Develop novel Agentic AI architectures</li>
+                            <li>Advance multi-agent system theory</li>
+                            <li>Publish in NeurIPS/ICML on LLM agents</li>
+                        </ul>
+                       
+                        <div class="skills-section">
+                            <h4>Key Skills:</h4>
+                            <div class="skills-grid">
+                                <span class="skill-tag">Advanced ML/DL</span>
+                                <span class="skill-tag">Agentic Systems</span>
+                                <span class="skill-tag">Research Methods</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LLM Engineer -->
+                <div class="pathway-card llm">
+                    <div class="pathway-header">
+                        <div class="pathway-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>LLM Engineer</h3>
+                        <div class="salary-range">₹15-30 LPA</div>
+                    </div>
+                    <div class="pathway-body">
+                        <h4>Core Responsibilities:</h4>
+                        <ul>
+                            <li>Optimize LLMs for agent workflows</li>
+                            <li>Develop advanced prompt engineering</li>
+                            <li>Build RAG systems for agents</li>
+                        </ul>
+                       
+                        <div class="skills-section">
+                            <h4>Key Skills:</h4>
+                            <div class="skills-grid">
+                                <span class="skill-tag">LangChain</span>
+                                <span class="skill-tag">Prompt Engineering</span>
+                                <span class="skill-tag">LLM APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Generative AI Engineer -->
+                <div class="pathway-card generative">
+                    <div class="pathway-header">
+                        <div class="pathway-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3>Generative AI Engineer</h3>
+                        <div class="salary-range">₹20-40 LPA</div>
+                    </div>
+                    <div class="pathway-body">
+                        <h4>Core Responsibilities:</h4>
+                        <ul>
+                            <li>Develop generative models for content</li>
+                            <li>Implement diffusion/transformer models</li>
+                            <li>Optimize text-to-X generation</li>
+                        </ul>
+
+                    <div class="skills-section">
+                            <h4>Key Skills:</h4>
+                            <div class="skills-grid">
+                                <span class="skill-tag">Diffusion Models</span>
+                                <span class="skill-tag">Transformers</span>
+                                <span class="skill-tag">Stable Diffusion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Agent Engineer -->
+                <div class="pathway-card agent">
+                    <div class="pathway-header">
+                        <div class="pathway-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI Agent Engineer</h3>
+                        <div class="salary-range">₹22-45 LPA</div>
+                    </div>
+                    <div class="pathway-body">
+                        <h4>Core Responsibilities:</h4>
+                        <ul>
+                            <li>Build autonomous agent systems</li>
+                            <li>Implement agentic workflows</li>
+                            <li>Develop multi-agent coordination</li>
+                        </ul>
+                       
+                        <div class="skills-section">
+                            <h4>Key Skills:</h4>
+                            <div class="skills-grid">
+                                <span class="skill-tag">AutoGen</span>
+                                <span class="skill-tag">CrewAI</span>
+                                <span class="skill-tag">Agent Orchestration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prompt Engineer -->
+                <div class="pathway-card prompt">
+                    <div class="pathway-header">
+                        <div class="pathway-icon">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <h3>Prompt Engineer</h3>
+                        <div class="salary-range">₹12-25 LPA</div>
+                    </div>
+                    <div class="pathway-body">
+                    <h4>Core Responsibilities:</h4>
+                    <ul>
+                        <li>Design effective prompts for LLMs</li>
+                        <li>Experiment with few-shot & zero-shot learning</li>
+                        <li>Evaluate and optimize model responses</li>
+                    </ul>
+                    <div class="skills-section">
+                        <h4>Key Skills:</h4>
+                        <div class="skills-grid">
+                            <span class="skill-tag">Prompt Design</span>
+                            <span class="skill-tag">NLP</span>
+                            <span class="skill-tag">Evaluation Metrics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Product Manager -->
+            <div class="pathway-card product">
+                <div class="pathway-header">
+                    <div class="pathway-icon">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <h3>AI Product Manager</h3>
+                <div class="salary-range">₹18-32 LPA</div>
+            </div>
+            <div class="pathway-body">
+                <h4>Core Responsibilities:</h4>
+                <ul>
+                    <li>Define AI product strategy & vision</li>
+                    <li>Collaborate with engineering & research teams</li>
+                    <li>Ensure ethical & user-friendly AI design</li>
+                </ul>
+                <div class="skills-section">
+                    <h4>Key Skills:</h4>
+                    <div class="skills-grid">
+                        <span class="skill-tag">Product Strategy</span>
+                        <span class="skill-tag">AI Ethics</span>
+                        <span class="skill-tag">Agile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch to enroll or request more information</p>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>MasterAgenticAI</h3>
+                    <p>Advanced training in Generative AI and Agentic Automation for corporate professionals since 2009.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Yashashree IT Park, Karvenagar, 2nd Floor, Pune</p>
+                    <p><i class="fas fa-phone"></i> +91 7517653975</p>
+                    <p><i class="fas fa-envelope"></i> hr@masteragenticai.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-choose">Why Choose Us</a></li>
+                        <li><a href="#syllabus">Syllabus</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#career">Career Path</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Gen AI Mastery</a></li>
+                        <li><a href="#">Agentic Automation</a></li>
+                        <li><a href="#">LLM Specialization</a></li>
+                        <li><a href="#">Corporate Training</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 MasterAgenticAI.com. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+            });
+            
+            // Close mobile menu when clicking on a link
+            const mobileLinks = document.querySelectorAll('.mobile-menu a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.remove('active');
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
